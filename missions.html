@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Миссии — ORBIT</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header"><a class="brand" href="index.html">◉ ORBIT</a><button class="menu-toggle">☰</button>
+        <nav class="nav"><a href="index.html">Главная</a><a href="planets.html">Планеты</a><a class="active"
+                href="missions.html">Миссии</a><a href="gallery.html">Галерея</a><a class="nav-cta"
+                href="booking.html">Стать участником ↗</a></nav><button class="theme-toggle">☼</button>
+    </header>
+    <main class="inner-page">
+        <p class="eyebrow">03 / EXPEDITION LOG</p>
+        <h1 class="page-title">МАРШРУТЫ<br><em>В НЕИЗВЕДАННОЕ.</em></h1>
+        <p class="lead narrow">Каждая экспедиция — это шаг к новым знаниям. Выбери сценарий путешествия.</p>
+        <div class="mission-grid">
+            <article class="mission-card"><span class="eyebrow">MISSION 001 · 12 DAYS</span>
+                <div class="mission-icon">☄</div>
+                <h2>Красный горизонт</h2>
+                <p>Виртуальная экспедиция на Марс: поверхность, каньоны и полярные шапки.</p>
+                <div class="mission-meta"><span>Сложность: базовая</span><span>Марс</span></div><a class="text-link"
+                    href="booking.html">Выбрать маршрут ↗</a>
+            </article>
+            <article class="mission-card featured"><span class="eyebrow">MISSION 002 · 21 DAYS</span>
+                <div class="mission-icon">◎</div>
+                <h2>Властелин колец</h2>
+                <p>Путешествие к Сатурну и исследование его удивительной системы колец.</p>
+                <div class="mission-meta"><span>Сложность: средняя</span><span>Сатурн</span></div><a class="text-link"
+                    href="booking.html">Выбрать маршрут ↗</a>
+            </article>
+            <article class="mission-card"><span class="eyebrow">MISSION 003 · 30 DAYS</span>
+                <div class="mission-icon">✧</div>
+                <h2>За край системы</h2>
+                <p>Исследование ледяных гигантов и загадок внешней части Солнечной системы.</p>
+                <div class="mission-meta"><span>Сложность: высокая</span><span>Нептун</span></div><a class="text-link"
+                    href="booking.html">Выбрать маршрут ↗</a>
+            </article>
+        </div>
+        <section class="mission-quote">
+            <p class="eyebrow">FLIGHT COMPUTER</p>
+            <h2>Рассчитай свой<br><em>космический возраст.</em></h2><label for="age">Сколько тебе лет на Земле?</label>
+            <div class="age-tool"><input id="age" type="number" min="1" max="120" placeholder="Например, 20"><button
+                    class="button primary" id="age-calc">Рассчитать</button></div>
+            <p id="age-result" class="result" aria-live="polite">Узнай, сколько тебе было бы лет на других планетах.</p>
+        </section>
+    </main>
+    <footer class="footer"><a class="brand" href="index.html">◉ ORBIT</a><span>© 2026 ORBIT SPACE</span></footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

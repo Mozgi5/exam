@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Стать участником — ORBIT</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header"><a class="brand" href="index.html">◉ ORBIT</a><button class="menu-toggle">☰</button>
+        <nav class="nav"><a href="index.html">Главная</a><a href="planets.html">Планеты</a><a
+                href="missions.html">Миссии</a><a href="gallery.html">Галерея</a><a class="nav-cta active"
+                href="booking.html">Стать участником ↗</a></nav><button class="theme-toggle">☼</button>
+    </header>
+    <main class="inner-page booking-layout">
+        <div>
+            <p class="eyebrow">05 / JOIN THE CREW</p>
+            <h1 class="page-title">ТВОЁ МЕСТО<br><em>СРЕДИ ЗВЁЗД.</em></h1>
+            <p class="lead narrow">Оставь заявку на участие в виртуальной экспедиции. Выбери направление — и мы
+                подготовим твой маршрут.</p>
+            <div class="booking-note"><span>✦</span>
+                <p>Каждое большое открытие начинается с одного решения — отправиться навстречу неизвестному.</p>
+            </div>
+        </div>
+        <form class="booking-form" id="booking-form">
+            <h2>Заявка участника</h2><label>Имя<input name="name" type="text" required minlength="2"
+                    placeholder="Как к тебе обращаться?"></label><label>Email<input name="email" type="email" required
+                    placeholder="name@example.com"></label><label>Космическое направление<select name="mission"
+                    required>
+                    <option value="">Выбери миссию</option>
+                    <option>Красный горизонт — Марс</option>
+                    <option>Властелин колец — Сатурн</option>
+                    <option>За край системы — Нептун</option>
+                </select></label><label>Почему хочешь отправиться?<textarea name="message" rows="4" maxlength="500"
+                    placeholder="Расскажи о своём интересе к космосу..."></textarea></label><button
+                class="button primary" type="submit">Отправить заявку ↗</button>
+            <p class="form-status" aria-live="polite"></p><small>Демонстрационная форма учебного проекта. Данные не
+                отправляются на сервер.</small>
+        </form>
+    </main>
+    <footer class="footer"><a class="brand" href="index.html">◉ ORBIT</a><span>© 2026 ORBIT SPACE</span></footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

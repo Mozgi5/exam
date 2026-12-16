@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Галерея — ORBIT</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header"><a class="brand" href="index.html">◉ ORBIT</a><button class="menu-toggle">☰</button>
+        <nav class="nav"><a href="index.html">Главная</a><a href="planets.html">Планеты</a><a
+                href="missions.html">Миссии</a><a class="active" href="gallery.html">Галерея</a><a class="nav-cta"
+                href="booking.html">Стать участником ↗</a></nav><button class="theme-toggle">☼</button>
+    </header>
+    <main class="inner-page">
+        <p class="eyebrow">04 / VISUAL ARCHIVE</p>
+        <h1 class="page-title">КРАСОТА<br><em>БЕСКОНЕЧНОСТИ.</em></h1>
+        <p class="lead narrow">Визуальный дневник нашей космической экспедиции. Нажми на изображение, чтобы рассмотреть
+            его.</p>
+        <div class="gallery-grid"><button class="gallery-tile tile-nebula"
+                data-caption="Туманность — звёздная колыбель"><span>01 / NEBULA</span><b>Рождение
+                    звёзд</b></button><button class="gallery-tile tile-moon"
+                data-caption="Лунная поверхность — следы древних ударов"><span>02 / MOON</span><b>Тихая
+                    поверхность</b></button><button class="gallery-tile tile-red"
+                data-caption="Марс — планета красных пустынь"><span>03 / MARS</span><b>Красная
+                    пустыня</b></button><button class="gallery-tile tile-ring"
+                data-caption="Сатурн — ледяные кольца"><span>04 / SATURN</span><b>Ледяные кольца</b></button><button
+                class="gallery-tile tile-blue" data-caption="Далёкий Нептун"><span>05 / NEPTUNE</span><b>Синий
+                    горизонт</b></button><button class="gallery-tile tile-earth"
+                data-caption="Земля — наш общий дом"><span>06 / EARTH</span><b>Дом среди звёзд</b></button></div>
+    </main>
+    <div class="modal" id="gallery-modal" aria-hidden="true"><button class="modal-close" aria-label="Закрыть">×</button>
+        <div class="modal-art"></div>
+        <p class="modal-caption"></p>
+    </div>
+    <footer class="footer"><a class="brand" href="index.html">◉ ORBIT</a><span>© 2026 ORBIT SPACE</span></footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
